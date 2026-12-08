@@ -83,6 +83,12 @@ seq kmh fuel=.. range=.. fuelLv=.. odo=.. bcmOdo=.. batSoc=.. pgsP=.. ...
 
 개인 용도로 만든 시험판입니다. 차량 개조(NEMESIS 사용)로 인한 보증이나 문제는 사용자 책임입니다.
 
+## 개발 방식
+
+이 프로젝트의 코드와 문서는 AI(Anthropic의 Claude)의 도움을 받아 작성했고, 제가 실제 차량(K8 2023 LPG)에서 직접 설치해 테스트하며 수정했습니다.
+계산 로직에는 단위 테스트가 있지만, 차량 서비스에서 값을 읽는 부분과 위젯 화면은 실차에서만 확인했습니다.
+root 권한으로 실행되는 패키지이니 설치 전에 코드를 직접 확인하시길 권합니다.
+
 <a id="english"></a>
 
 K8 LPG Range Calculator (NEMESIS package)
@@ -168,3 +174,9 @@ The head unit shell has no tail command. Use cat.
 License / disclaimer
 
 A personal hobby project, released as a test version. Any warranty issue or problem caused by modifying the vehicle (using NEMESIS) is the user's own responsibility.
+
+## How it was built
+
+The code and documentation of this project were written with the help of AI (Anthropic's Claude), and I iterated on them by installing and testing on my own car (Kia K8 2023 LPG).
+The calculation logic has unit tests, but reading values from the vehicle services and the widget display were verified only on the real car.
+Because the package runs as root, please review the code yourself before installing.
