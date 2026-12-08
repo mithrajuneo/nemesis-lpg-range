@@ -93,7 +93,7 @@ root 권한으로 실행되는 패키지이니 설치 전에 코드를 직접 �
 
 <a id="english"></a>
 
-K8 LPG Range Calculator (NEMESIS package)
+LPG Range Calculator (NEMESIS package)
 
 LPG cars do not show remaining range or fuel economy on the instrument cluster. This package calculates both from your fill-ups and the cluster odometer (odo), and shows them in a small overlay widget on the head unit (on top of CarPlay as well).
 
@@ -155,7 +155,7 @@ The collector only reads values from the stock vehicle services and changes no s
 Because of how NEMESIS works, the collector and the app run as root. Review the source before installing.
 Saved data is kept in /data/local/tmp so it survives uninstalling the app. Delete it manually if you want it gone.
 Tested environment
-Kia K8 2023 LPG (3.5 LPi), NEMESIS 1.16.9 + HMG-API, wireless CarPlay
+Kia K8 2022 LPG (3.5 LPi), NEMESIS 1.17.1 + HMG-API 1.1.0
 Other models and head units have not been tested. If the stock service names or values differ, it may not work.
 Values are estimates. Trust the cluster warning lights and the real fuel state first. The author takes no responsibility for running out of fuel while relying on this app.
 Known limitations
