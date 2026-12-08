@@ -1,4 +1,4 @@
-K8 LPG 주행가능거리 계산기 (NEMESIS 패키지)
+LPG 주행가능거리 계산기 (NEMESIS 패키지)
 
 <img src="widget.png" width="480">
 <img src="app.png" width="480">
