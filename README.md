@@ -1,5 +1,8 @@
 K8 LPG 주행가능거리 계산기 (NEMESIS 패키지)
 
+<img src="widget.png" width="480">
+<img src="app.png" width="480">
+
 한국어 | English
 
 LPG 차량은 계기판에 주행가능거리와 연비가 나오지 않습니다. 이 패키지는 주유 기록과 계기판 누적거리(odo)로 남은 거리를 직접 계산해서, 헤드유닛 화면 구석(CarPlay 위 포함)에 작은 위젯으로 보여줍니다.
