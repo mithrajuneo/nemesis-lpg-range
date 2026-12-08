@@ -93,8 +93,6 @@ root 권한으로 실행되는 패키지이니 설치 전에 코드를 직접 �
 
 K8 LPG Range Calculator (NEMESIS package)
 
-한국어 | English
-
 LPG cars do not show remaining range or fuel economy on the instrument cluster. This package calculates both from your fill-ups and the cluster odometer (odo), and shows them in a small overlay widget on the head unit (on top of CarPlay as well).
 
 Since fill : 50.0km   / 12V : 90%
