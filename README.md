@@ -171,7 +171,7 @@ Data lost after reinstall	Check that /data/local/tmp/rangeleft-keep/keep.propert
 
 The head unit shell has no tail command. Use cat.
 
-License / disclaimer
+License/ disclaimer
 
 A personal hobby project, released as a test version. Any warranty issue or problem caused by modifying the vehicle (using NEMESIS) is the user's own responsibility.
 
